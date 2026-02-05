@@ -3,11 +3,51 @@
   "WorkspaceRootPath": "E:\\TechnoSystemsRentalApp\\TechnoSystemsRentalApp\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{DEF7F4F2-4326-4D21-AF3C-756348AA63A9}|TechnoSystemsRentalApp\\TechnoSystemsRentalApp.csproj|e:\\technosystemsrentalapp\\technosystemsrentalapp\\technosystemsrentalapp\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "AbsoluteMoniker": "D:0:0:{DEF7F4F2-4326-4D21-AF3C-756348AA63A9}|TechnoSystemsRentalApp\\TechnoSystemsRentalApp.csproj|e:\\technosystemsrentalapp\\technosystemsrentalapp\\technosystemsrentalapp\\viewmodels\\requestviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DEF7F4F2-4326-4D21-AF3C-756348AA63A9}|TechnoSystemsRentalApp\\TechnoSystemsRentalApp.csproj|solutionrelative:technosystemsrentalapp\\viewmodels\\requestviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DEF7F4F2-4326-4D21-AF3C-756348AA63A9}|TechnoSystemsRentalApp\\TechnoSystemsRentalApp.csproj|e:\\technosystemsrentalapp\\technosystemsrentalapp\\technosystemsrentalapp\\viewmodels\\managerviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DEF7F4F2-4326-4D21-AF3C-756348AA63A9}|TechnoSystemsRentalApp\\TechnoSystemsRentalApp.csproj|solutionrelative:technosystemsrentalapp\\viewmodels\\managerviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DEF7F4F2-4326-4D21-AF3C-756348AA63A9}|TechnoSystemsRentalApp\\TechnoSystemsRentalApp.csproj|e:\\technosystemsrentalapp\\technosystemsrentalapp\\technosystemsrentalapp\\viewmodels\\loginviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DEF7F4F2-4326-4D21-AF3C-756348AA63A9}|TechnoSystemsRentalApp\\TechnoSystemsRentalApp.csproj|solutionrelative:technosystemsrentalapp\\viewmodels\\loginviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DEF7F4F2-4326-4D21-AF3C-756348AA63A9}|TechnoSystemsRentalApp\\TechnoSystemsRentalApp.csproj|e:\\technosystemsrentalapp\\technosystemsrentalapp\\technosystemsrentalapp\\viewmodels\\baseviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DEF7F4F2-4326-4D21-AF3C-756348AA63A9}|TechnoSystemsRentalApp\\TechnoSystemsRentalApp.csproj|solutionrelative:technosystemsrentalapp\\viewmodels\\baseviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DEF7F4F2-4326-4D21-AF3C-756348AA63A9}|TechnoSystemsRentalApp\\TechnoSystemsRentalApp.csproj|e:\\technosystemsrentalapp\\technosystemsrentalapp\\technosystemsrentalapp\\viewmodels\\tariffviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DEF7F4F2-4326-4D21-AF3C-756348AA63A9}|TechnoSystemsRentalApp\\TechnoSystemsRentalApp.csproj|solutionrelative:technosystemsrentalapp\\viewmodels\\tariffviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DEF7F4F2-4326-4D21-AF3C-756348AA63A9}|TechnoSystemsRentalApp\\TechnoSystemsRentalApp.csproj|e:\\technosystemsrentalapp\\technosystemsrentalapp\\technosystemsrentalapp\\models\\databasehelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DEF7F4F2-4326-4D21-AF3C-756348AA63A9}|TechnoSystemsRentalApp\\TechnoSystemsRentalApp.csproj|solutionrelative:technosystemsrentalapp\\models\\databasehelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DEF7F4F2-4326-4D21-AF3C-756348AA63A9}|TechnoSystemsRentalApp\\TechnoSystemsRentalApp.csproj|E:\\TechnoSystemsRentalApp\\TechnoSystemsRentalApp\\technosystemsrentalapp\\models\\service.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DEF7F4F2-4326-4D21-AF3C-756348AA63A9}|TechnoSystemsRentalApp\\TechnoSystemsRentalApp.csproj|solutionrelative:technosystemsrentalapp\\models\\service.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DEF7F4F2-4326-4D21-AF3C-756348AA63A9}|TechnoSystemsRentalApp\\TechnoSystemsRentalApp.csproj|E:\\TechnoSystemsRentalApp\\TechnoSystemsRentalApp\\technosystemsrentalapp\\models\\request.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DEF7F4F2-4326-4D21-AF3C-756348AA63A9}|TechnoSystemsRentalApp\\TechnoSystemsRentalApp.csproj|solutionrelative:technosystemsrentalapp\\models\\request.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DEF7F4F2-4326-4D21-AF3C-756348AA63A9}|TechnoSystemsRentalApp\\TechnoSystemsRentalApp.csproj|E:\\TechnoSystemsRentalApp\\TechnoSystemsRentalApp\\technosystemsrentalapp\\models\\tariff.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DEF7F4F2-4326-4D21-AF3C-756348AA63A9}|TechnoSystemsRentalApp\\TechnoSystemsRentalApp.csproj|solutionrelative:technosystemsrentalapp\\models\\tariff.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DEF7F4F2-4326-4D21-AF3C-756348AA63A9}|TechnoSystemsRentalApp\\TechnoSystemsRentalApp.csproj|E:\\TechnoSystemsRentalApp\\TechnoSystemsRentalApp\\technosystemsrentalapp\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DEF7F4F2-4326-4D21-AF3C-756348AA63A9}|TechnoSystemsRentalApp\\TechnoSystemsRentalApp.csproj|solutionrelative:technosystemsrentalapp\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DEF7F4F2-4326-4D21-AF3C-756348AA63A9}|TechnoSystemsRentalApp\\TechnoSystemsRentalApp.csproj|E:\\TechnoSystemsRentalApp\\TechnoSystemsRentalApp\\technosystemsrentalapp\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
       "RelativeMoniker": "D:0:0:{DEF7F4F2-4326-4D21-AF3C-756348AA63A9}|TechnoSystemsRentalApp\\TechnoSystemsRentalApp.csproj|solutionrelative:technosystemsrentalapp\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{DEF7F4F2-4326-4D21-AF3C-756348AA63A9}|TechnoSystemsRentalApp\\TechnoSystemsRentalApp.csproj|e:\\technosystemsrentalapp\\technosystemsrentalapp\\technosystemsrentalapp\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{DEF7F4F2-4326-4D21-AF3C-756348AA63A9}|TechnoSystemsRentalApp\\TechnoSystemsRentalApp.csproj|E:\\TechnoSystemsRentalApp\\TechnoSystemsRentalApp\\technosystemsrentalapp\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{DEF7F4F2-4326-4D21-AF3C-756348AA63A9}|TechnoSystemsRentalApp\\TechnoSystemsRentalApp.csproj|solutionrelative:technosystemsrentalapp\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
@@ -18,23 +58,148 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 0,
+          "SelectedChildIndex": 1,
           "Children": [
             {
               "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ManagerViewModel.cs",
+              "DocumentMoniker": "E:\\TechnoSystemsRentalApp\\TechnoSystemsRentalApp\\TechnoSystemsRentalApp\\ViewModels\\ManagerViewModel.cs",
+              "RelativeDocumentMoniker": "TechnoSystemsRentalApp\\ViewModels\\ManagerViewModel.cs",
+              "ToolTip": "E:\\TechnoSystemsRentalApp\\TechnoSystemsRentalApp\\TechnoSystemsRentalApp\\ViewModels\\ManagerViewModel.cs",
+              "RelativeToolTip": "TechnoSystemsRentalApp\\ViewModels\\ManagerViewModel.cs",
+              "ViewState": "AgIAACMAAAAAAAAAAAAuwDEAAABPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-05T01:03:03.531Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
               "DocumentIndex": 0,
+              "Title": "RequestViewModel.cs",
+              "DocumentMoniker": "E:\\TechnoSystemsRentalApp\\TechnoSystemsRentalApp\\TechnoSystemsRentalApp\\ViewModels\\RequestViewModel.cs",
+              "RelativeDocumentMoniker": "TechnoSystemsRentalApp\\ViewModels\\RequestViewModel.cs",
+              "ToolTip": "E:\\TechnoSystemsRentalApp\\TechnoSystemsRentalApp\\TechnoSystemsRentalApp\\ViewModels\\RequestViewModel.cs",
+              "RelativeToolTip": "TechnoSystemsRentalApp\\ViewModels\\RequestViewModel.cs",
+              "ViewState": "AgIAAGQAAAAAAAAAAAAowHsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-05T01:02:37.538Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "TariffViewModel.cs",
+              "DocumentMoniker": "E:\\TechnoSystemsRentalApp\\TechnoSystemsRentalApp\\TechnoSystemsRentalApp\\ViewModels\\TariffViewModel.cs",
+              "RelativeDocumentMoniker": "TechnoSystemsRentalApp\\ViewModels\\TariffViewModel.cs",
+              "ToolTip": "E:\\TechnoSystemsRentalApp\\TechnoSystemsRentalApp\\TechnoSystemsRentalApp\\ViewModels\\TariffViewModel.cs",
+              "RelativeToolTip": "TechnoSystemsRentalApp\\ViewModels\\TariffViewModel.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAuwCAAAAA/AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-05T01:02:17.007Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "BaseViewModel.cs",
+              "DocumentMoniker": "E:\\TechnoSystemsRentalApp\\TechnoSystemsRentalApp\\TechnoSystemsRentalApp\\ViewModels\\BaseViewModel.cs",
+              "RelativeDocumentMoniker": "TechnoSystemsRentalApp\\ViewModels\\BaseViewModel.cs",
+              "ToolTip": "E:\\TechnoSystemsRentalApp\\TechnoSystemsRentalApp\\TechnoSystemsRentalApp\\ViewModels\\BaseViewModel.cs",
+              "RelativeToolTip": "TechnoSystemsRentalApp\\ViewModels\\BaseViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-05T01:02:06.119Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "LoginViewModel.cs",
+              "DocumentMoniker": "E:\\TechnoSystemsRentalApp\\TechnoSystemsRentalApp\\TechnoSystemsRentalApp\\ViewModels\\LoginViewModel.cs",
+              "RelativeDocumentMoniker": "TechnoSystemsRentalApp\\ViewModels\\LoginViewModel.cs",
+              "ToolTip": "E:\\TechnoSystemsRentalApp\\TechnoSystemsRentalApp\\TechnoSystemsRentalApp\\ViewModels\\LoginViewModel.cs",
+              "RelativeToolTip": "TechnoSystemsRentalApp\\ViewModels\\LoginViewModel.cs",
+              "ViewState": "AgIAABsAAAAAAAAAAAAQwCcAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-05T01:01:46.711Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "DatabaseHelper.cs",
+              "DocumentMoniker": "E:\\TechnoSystemsRentalApp\\TechnoSystemsRentalApp\\TechnoSystemsRentalApp\\Models\\DatabaseHelper.cs",
+              "RelativeDocumentMoniker": "TechnoSystemsRentalApp\\Models\\DatabaseHelper.cs",
+              "ToolTip": "E:\\TechnoSystemsRentalApp\\TechnoSystemsRentalApp\\TechnoSystemsRentalApp\\Models\\DatabaseHelper.cs",
+              "RelativeToolTip": "TechnoSystemsRentalApp\\Models\\DatabaseHelper.cs",
+              "ViewState": "AgIAAD8BAAAAAAAAAAAuwFEBAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-05T01:00:20.822Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Service.cs",
+              "DocumentMoniker": "E:\\TechnoSystemsRentalApp\\TechnoSystemsRentalApp\\TechnoSystemsRentalApp\\Models\\Service.cs",
+              "RelativeDocumentMoniker": "TechnoSystemsRentalApp\\Models\\Service.cs",
+              "ToolTip": "E:\\TechnoSystemsRentalApp\\TechnoSystemsRentalApp\\TechnoSystemsRentalApp\\Models\\Service.cs",
+              "RelativeToolTip": "TechnoSystemsRentalApp\\Models\\Service.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-05T01:00:08.342Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Request.cs",
+              "DocumentMoniker": "E:\\TechnoSystemsRentalApp\\TechnoSystemsRentalApp\\TechnoSystemsRentalApp\\Models\\Request.cs",
+              "RelativeDocumentMoniker": "TechnoSystemsRentalApp\\Models\\Request.cs",
+              "ToolTip": "E:\\TechnoSystemsRentalApp\\TechnoSystemsRentalApp\\TechnoSystemsRentalApp\\Models\\Request.cs",
+              "RelativeToolTip": "TechnoSystemsRentalApp\\Models\\Request.cs",
+              "ViewState": "AgIAAAEAAAAAAAAAAAAuwB0AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-05T00:59:59.064Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Tariff.cs",
+              "DocumentMoniker": "E:\\TechnoSystemsRentalApp\\TechnoSystemsRentalApp\\TechnoSystemsRentalApp\\Models\\Tariff.cs",
+              "RelativeDocumentMoniker": "TechnoSystemsRentalApp\\Models\\Tariff.cs",
+              "ToolTip": "E:\\TechnoSystemsRentalApp\\TechnoSystemsRentalApp\\TechnoSystemsRentalApp\\Models\\Tariff.cs",
+              "RelativeToolTip": "TechnoSystemsRentalApp\\Models\\Tariff.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAuwCEAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-05T00:59:46.185Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "User.cs",
+              "DocumentMoniker": "E:\\TechnoSystemsRentalApp\\TechnoSystemsRentalApp\\TechnoSystemsRentalApp\\Models\\User.cs",
+              "RelativeDocumentMoniker": "TechnoSystemsRentalApp\\Models\\User.cs",
+              "ToolTip": "E:\\TechnoSystemsRentalApp\\TechnoSystemsRentalApp\\TechnoSystemsRentalApp\\Models\\User.cs",
+              "RelativeToolTip": "TechnoSystemsRentalApp\\Models\\User.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-05T00:59:28.168Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
               "Title": "MainWindow.xaml",
               "DocumentMoniker": "E:\\TechnoSystemsRentalApp\\TechnoSystemsRentalApp\\TechnoSystemsRentalApp\\MainWindow.xaml",
               "RelativeDocumentMoniker": "TechnoSystemsRentalApp\\MainWindow.xaml",
               "ToolTip": "E:\\TechnoSystemsRentalApp\\TechnoSystemsRentalApp\\TechnoSystemsRentalApp\\MainWindow.xaml",
               "RelativeToolTip": "TechnoSystemsRentalApp\\MainWindow.xaml",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
-              "WhenOpened": "2026-02-05T00:49:19.393Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-02-05T00:49:19.393Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
+              "DocumentIndex": 11,
               "Title": "MainWindow.xaml.cs",
               "DocumentMoniker": "E:\\TechnoSystemsRentalApp\\TechnoSystemsRentalApp\\TechnoSystemsRentalApp\\MainWindow.xaml.cs",
               "RelativeDocumentMoniker": "TechnoSystemsRentalApp\\MainWindow.xaml.cs",
@@ -42,8 +207,7 @@
               "RelativeToolTip": "TechnoSystemsRentalApp\\MainWindow.xaml.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-02-05T00:49:18.988Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-02-05T00:49:18.988Z"
             }
           ]
         }
