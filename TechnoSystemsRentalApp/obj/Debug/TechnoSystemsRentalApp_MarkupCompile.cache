@@ -10,11 +10,11 @@ none
 false
 DEBUG;TRACE
 E:\TechnoSystemsRentalApp\TechnoSystemsRentalApp\TechnoSystemsRentalApp\App.xaml
-1219584333
+4-2012457162
 
-151108816912
+19982937451
 191367828200
-MainWindow.xaml;
+Views\GuestView.xaml;Views\LoginView.xaml;Views\MainWindow.xaml;Views\ManagerView.xaml;
 
 True
 

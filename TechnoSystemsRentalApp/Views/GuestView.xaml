@@ -1,0 +1,222 @@
+﻿<UserControl x:Class="TechnoSystemsRentalApp.Views.GuestView"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" 
+             xmlns:d="http://schemas.microsoft.com/expression/blend/2008" 
+             xmlns:local="clr-namespace:TechnoSystemsRentalApp"
+             xmlns:converters="clr-namespace:TechnoSystemsRentalApp.Converters"
+             mc:Ignorable="d" 
+             d:DesignHeight="600" d:DesignWidth="800">
+
+    <UserControl.Resources>
+        <converters:ImagePathConverter x:Key="ImagePathConverter"/>
+        <converters:LicenseColorConverter x:Key="LicenseColorConverter"/>
+        <converters:ActiveStatusConverter x:Key="ActiveStatusConverter"/>
+        <converters:NullToVisibilityConverter x:Key="NullToVisibilityConverter"/>
+    </UserControl.Resources>
+
+    <DockPanel>
+        <!-- Шапка -->
+        <Border DockPanel.Dock="Top" Background="#2C3E50" Padding="15">
+            <Grid>
+                <Grid.ColumnDefinitions>
+                    <ColumnDefinition Width="Auto"/>
+                    <ColumnDefinition Width="*"/>
+                    <ColumnDefinition Width="Auto"/>
+                </Grid.ColumnDefinitions>
+
+                <Button Grid.Column="0" 
+                        Content="← Назад" 
+                        Padding="15,8"
+                        Background="Transparent"
+                        Foreground="White"
+                        BorderThickness="0"
+                        FontSize="14"
+                        Cursor="Hand"
+                        Click="BackButton_Click">
+                    <Button.Style>
+                        <Style TargetType="Button">
+                            <Style.Triggers>
+                                <Trigger Property="IsMouseOver" Value="True">
+                                    <Setter Property="Background" Value="#34495E"/>
+                                </Trigger>
+                            </Style.Triggers>
+                        </Style>
+                    </Button.Style>
+                </Button>
+
+                <TextBlock Grid.Column="1" 
+                           Text="Тарифы для гостя" 
+                           FontSize="20" 
+                           FontWeight="Bold" 
+                           Foreground="White"
+                           HorizontalAlignment="Center"
+                           VerticalAlignment="Center"/>
+
+                <StackPanel Grid.Column="2" Orientation="Horizontal">
+                    <TextBlock Text="Режим: " 
+                               Foreground="#BDC3C7"
+                               VerticalAlignment="Center"
+                               Margin="0,0,5,0"/>
+                    <TextBlock Text="Гость" 
+                               Foreground="White"
+                               FontWeight="Bold"
+                               VerticalAlignment="Center"/>
+                </StackPanel>
+            </Grid>
+        </Border>
+
+        <!-- Основной контент -->
+        <ScrollViewer>
+            <ItemsControl ItemsSource="{Binding Tariffs}" Margin="20">
+                <ItemsControl.ItemsPanel>
+                    <ItemsPanelTemplate>
+                        <WrapPanel Orientation="Horizontal" HorizontalAlignment="Center"/>
+                    </ItemsPanelTemplate>
+                </ItemsControl.ItemsPanel>
+
+                <ItemsControl.ItemTemplate>
+                    <DataTemplate>
+                        <Border Width="250" 
+                                Height="380" 
+                                Margin="10" 
+                                Background="White"
+                                BorderBrush="#DDD" 
+                                BorderThickness="1"
+                                CornerRadius="8">
+                            <Border.Style>
+                                <Style TargetType="Border">
+                                    <Style.Triggers>
+                                        <!-- Подсветка для скидки >15% -->
+                                        <DataTrigger Binding="{Binding HasBigDiscount}" Value="True">
+                                            <Setter Property="Background" Value="#FFD700"/>
+                                        </DataTrigger>
+                                        <!-- Подсветка для малого количества лицензий -->
+                                        <DataTrigger Binding="{Binding HasLowLicenses}" Value="True">
+                                            <Setter Property="Background" Value="#FFB6C1"/>
+                                        </DataTrigger>
+                                    </Style.Triggers>
+                                </Style>
+                            </Border.Style>
+
+                            <Grid>
+                                <Grid.RowDefinitions>
+                                    <RowDefinition Height="150"/>
+                                    <RowDefinition Height="*"/>
+                                    <RowDefinition Height="Auto"/>
+                                </Grid.RowDefinitions>
+
+                                <!-- Изображение -->
+                                <Border Grid.Row="0" Background="#ECF0F1" CornerRadius="8,8,0,0">
+                                    <Image Source="{Binding Image, Converter={StaticResource ImagePathConverter}}"
+                                           Stretch="UniformToFill"
+                                           HorizontalAlignment="Center"
+                                           VerticalAlignment="Center"
+                                           MaxHeight="130"/>
+                                </Border>
+
+                                <!-- Информация -->
+                                <StackPanel Grid.Row="1" Margin="15">
+                                    <TextBlock Text="{Binding Name}" 
+                                               FontSize="16" 
+                                               FontWeight="Bold"
+                                               TextWrapping="Wrap"
+                                               Margin="0,0,0,5">
+                                        <TextBlock.Style>
+                                            <Style TargetType="TextBlock">
+                                                <Style.Triggers>
+                                                    <!-- Жирный шрифт для тарифов, которые скоро начнутся -->
+                                                    <DataTrigger Binding="{Binding StartsSoon}" Value="True">
+                                                        <Setter Property="FontWeight" Value="Bold"/>
+                                                    </DataTrigger>
+                                                </Style.Triggers>
+                                            </Style>
+                                        </TextBlock.Style>
+                                    </TextBlock>
+
+                                    <TextBlock Text="{Binding ServiceName}" 
+                                               Foreground="#7F8C8D"
+                                               FontSize="12"
+                                               Margin="0,0,0,5"/>
+
+                                    <StackPanel Orientation="Horizontal" Margin="0,5,0,5">
+                                        <TextBlock Text="Срок: " Foreground="#666" FontSize="12"/>
+                                        <TextBlock Text="{Binding MonthCount}" Foreground="#666" FontSize="12"/>
+                                        <TextBlock Text=" мес." Foreground="#666" FontSize="12"/>
+                                    </StackPanel>
+
+                                    <StackPanel Orientation="Horizontal" Margin="0,5,0,5">
+                                        <TextBlock Text="Начало: " Foreground="#666" FontSize="12"/>
+                                        <TextBlock Text="{Binding Date, StringFormat='dd.MM.yyyy'}" 
+                                                   Foreground="#666" 
+                                                   FontSize="12"/>
+                                    </StackPanel>
+
+                                    <StackPanel Orientation="Horizontal" Margin="0,5,0,5">
+                                        <TextBlock Text="Лицензий: " Foreground="#666" FontSize="12"/>
+                                        <TextBlock Text="{Binding FreeLicense}" 
+                                                   Foreground="{Binding FreeLicense, Converter={StaticResource LicenseColorConverter}}"
+                                                   FontWeight="Bold"
+                                                   FontSize="12"/>
+                                        <TextBlock Text="/" Foreground="#666" FontSize="12"/>
+                                        <TextBlock Text="{Binding UserLimit}" Foreground="#666" FontSize="12"/>
+                                    </StackPanel>
+
+                                    <StackPanel Margin="0,10,0,5">
+                                        <TextBlock Text="Стоимость:" FontSize="12" Foreground="#666"/>
+                                        <StackPanel Orientation="Horizontal">
+                                            <TextBlock Text="{Binding Price, StringFormat='{}{0:N0}'}" 
+                                                       FontSize="18" 
+                                                       FontWeight="Bold"
+                                                       Foreground="#2C3E50"/>
+                                            <TextBlock Text=" ₽" 
+                                                       FontSize="14" 
+                                                       FontWeight="Bold"
+                                                       Foreground="#2C3E50"
+                                                       VerticalAlignment="Bottom"
+                                                       Margin="2,0,0,2"/>
+                                        </StackPanel>
+
+                                        <StackPanel Orientation="Horizontal" 
+                                                    Visibility="{Binding DiscountPercent, Converter={StaticResource NullToVisibilityConverter}}">
+                                            <TextBlock Text="{Binding BasePrice, StringFormat='{}{0:N0}'}" 
+                                                       TextDecorations="Strikethrough"
+                                                       Foreground="#95A5A6"
+                                                       FontSize="12"
+                                                       Margin="0,0,5,0"/>
+                                            <Border Background="#E74C3C" 
+                                                    CornerRadius="3" 
+                                                    Padding="3,1">
+                                                <TextBlock Text="{Binding DiscountPercent, StringFormat='-{0}%'}" 
+                                                           Foreground="White" 
+                                                           FontSize="10"
+                                                           FontWeight="Bold"/>
+                                            </Border>
+                                        </StackPanel>
+                                    </StackPanel>
+
+                                    <TextBlock Text="{Binding Description}" 
+                                               FontSize="11" 
+                                               Foreground="#666"
+                                               TextWrapping="Wrap"
+                                               MaxHeight="40"
+                                               TextTrimming="CharacterEllipsis"/>
+                                </StackPanel>
+
+                                <!-- Статус -->
+                                <Border Grid.Row="2" 
+                                        Background="#F8F9F9" 
+                                        CornerRadius="0,0,8,8" 
+                                        Padding="10">
+                                    <TextBlock Text="{Binding IsActive, Converter={StaticResource ActiveStatusConverter}}"
+                                               HorizontalAlignment="Center"
+                                               FontWeight="Bold"/>
+                                </Border>
+                            </Grid>
+                        </Border>
+                    </DataTemplate>
+                </ItemsControl.ItemTemplate>
+            </ItemsControl>
+        </ScrollViewer>
+    </DockPanel>
+</UserControl>
