@@ -10,11 +10,11 @@ none
 false
 DEBUG;TRACE
 E:\TechnoSystemsRentalApp\TechnoSystemsRentalApp\TechnoSystemsRentalApp\App.xaml
-4-2012457162
-
-21926160158
+7-1863554304
+2-1937642220
+24-1311044120
 191367828200
-Views\GuestView.xaml;Views\LoginView.xaml;Views\MainWindow.xaml;Views\ManagerView.xaml;
+NewRequestDialog.xaml;Views\GuestView.xaml;Views\LoginView.xaml;MainWindow.xaml;Views\ManagerView.xaml;Views\RequestView.xaml;Views\TariffListView.xaml;
 
 True
 

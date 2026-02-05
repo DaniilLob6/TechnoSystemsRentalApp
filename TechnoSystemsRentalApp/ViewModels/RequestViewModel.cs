@@ -12,16 +12,16 @@ namespace TechnoSystemsRentalApp.ViewModels
         private ObservableCollection<Request> _requests;
         private ObservableCollection<Request> _filteredRequests;
         private string _searchText;
-        private int _selectedStatusFilter;
-        private Request _selectedRequest;
-
-        private List<User> _clients;
-        private List<Tariff> _tariffs;
+        private int _selectedStatusFilter = 0; // Все
 
         public ObservableCollection<Request> Requests
         {
             get => _requests;
-            set => SetProperty(ref _requests, value);
+            set
+            {
+                SetProperty(ref _requests, value);
+                FilterRequests();
+            }
         }
 
         public ObservableCollection<Request> FilteredRequests
@@ -50,30 +50,24 @@ namespace TechnoSystemsRentalApp.ViewModels
             }
         }
 
-        public Request SelectedRequest
+        // Коллекция для фильтра статусов
+        public List<StatusFilterItem> StatusFilters { get; } = new List<StatusFilterItem>
         {
-            get => _selectedRequest;
-            set => SetProperty(ref _selectedRequest, value);
-        }
+            new StatusFilterItem { Id = 0, Name = "Все" },
+            new StatusFilterItem { Id = 1, Name = "Новые" },
+            new StatusFilterItem { Id = 2, Name = "В обработке" },
+            new StatusFilterItem { Id = 3, Name = "Подтвержденные" },
+            new StatusFilterItem { Id = 4, Name = "Отклоненные" },
+            new StatusFilterItem { Id = 5, Name = "Завершенные" }
+        };
 
-        public List<User> Clients
-        {
-            get => _clients;
-            set => SetProperty(ref _clients, value);
-        }
-
-        public List<Tariff> Tariffs
-        {
-            get => _tariffs;
-            set => SetProperty(ref _tariffs, value);
-        }
+        public List<User> Clients { get; private set; }
+        public List<Tariff> Tariffs { get; private set; }
 
         public RequestViewModel()
         {
             Requests = new ObservableCollection<Request>();
             FilteredRequests = new ObservableCollection<Request>();
-            SelectedStatusFilter = 0; // Все
-
             LoadData();
         }
 
@@ -93,31 +87,41 @@ namespace TechnoSystemsRentalApp.ViewModels
                 // Загрузка тарифов
                 Tariffs = dbHelper.GetAllTariffs();
 
-                FilterRequests();
+                Console.WriteLine($"Загружено заявок: {requestList.Count}");
+                Console.WriteLine($"Загружено клиентов: {Clients.Count}");
+                Console.WriteLine($"Загружено тарифов: {Tariffs.Count}");
             }
             catch (Exception ex)
             {
-                MessageBox.Show($"Ошибка при загрузке данных: {ex.Message}", "Ошибка",
-                    MessageBoxButton.OK, MessageBoxImage.Error);
+                MessageBox.Show($"Ошибка при загрузке данных: {ex.Message}",
+                    "Ошибка", MessageBoxButton.OK, MessageBoxImage.Error);
+
+                Requests = new ObservableCollection<Request>();
+                Clients = new List<User>();
+                Tariffs = new List<Tariff>();
             }
         }
 
         private void FilterRequests()
         {
-            if (Requests == null) return;
+            if (Requests == null || !Requests.Any())
+            {
+                FilteredRequests = new ObservableCollection<Request>();
+                return;
+            }
 
-            var filtered = Requests.AsEnumerable();
+            IEnumerable<Request> filtered = Requests;
 
             // Поиск
             if (!string.IsNullOrWhiteSpace(SearchText))
             {
                 string searchLower = SearchText.ToLower();
                 filtered = filtered.Where(r =>
-                    r.UserFullName.ToLower().Contains(searchLower) ||
+                    (r.UserFullName?.ToLower() ?? "").Contains(searchLower) ||
                     r.Id.ToString().Contains(SearchText));
             }
 
-            // Фильтрация по статусу
+            // Фильтрация по статусу (0 = Все)
             if (SelectedStatusFilter > 0)
             {
                 filtered = filtered.Where(r => r.RequestStatusId == SelectedStatusFilter);
@@ -144,14 +148,15 @@ namespace TechnoSystemsRentalApp.ViewModels
                 if (success)
                 {
                     RefreshRequests();
+                    return true;
                 }
 
-                return success;
+                return false;
             }
             catch (Exception ex)
             {
-                MessageBox.Show($"Ошибка при обновлении статуса: {ex.Message}", "Ошибка",
-                    MessageBoxButton.OK, MessageBoxImage.Error);
+                MessageBox.Show($"Ошибка при обновлении статуса: {ex.Message}",
+                    "Ошибка", MessageBoxButton.OK, MessageBoxImage.Error);
                 return false;
             }
         }
@@ -166,16 +171,24 @@ namespace TechnoSystemsRentalApp.ViewModels
                 if (success)
                 {
                     RefreshRequests();
+                    return true;
                 }
 
-                return success;
+                return false;
             }
             catch (Exception ex)
             {
-                MessageBox.Show($"Ошибка при создании заявки: {ex.Message}", "Ошибка",
-                    MessageBoxButton.OK, MessageBoxImage.Error);
+                MessageBox.Show($"Ошибка при создании заявки: {ex.Message}",
+                    "Ошибка", MessageBoxButton.OK, MessageBoxImage.Error);
                 return false;
             }
         }
+    }
+
+    // Вспомогательный класс для фильтра статусов
+    public class StatusFilterItem
+    {
+        public int Id { get; set; }
+        public string Name { get; set; }
     }
 }

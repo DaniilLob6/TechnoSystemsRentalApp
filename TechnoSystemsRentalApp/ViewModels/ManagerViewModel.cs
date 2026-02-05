@@ -47,12 +47,28 @@ namespace TechnoSystemsRentalApp.ViewModels
             TariffVM = new TariffViewModel(user);
             RequestVM = new RequestViewModel();
 
-            ShowTariffsCommand = new RelayCommand(_ => CurrentView = TariffVM);
-            ShowRequestsCommand = new RelayCommand(_ => CurrentView = RequestVM);
+            ShowTariffsCommand = new RelayCommand(_ => ShowTariffs());
+            ShowRequestsCommand = new RelayCommand(_ => ShowRequests());
             LogoutCommand = new RelayCommand(_ => OnLogout?.Invoke());
 
             // По умолчанию показываем тарифы
-            CurrentView = TariffVM;
+            ShowTariffs();
+        }
+
+        private void ShowTariffs()
+        {
+            // СОЗДАЕМ View и устанавливаем DataContext
+            var tariffView = new Views.TariffListView();
+            tariffView.DataContext = TariffVM;  // <- ВАЖНО!
+            CurrentView = tariffView;
+        }
+
+        private void ShowRequests()
+        {
+            // СОЗДАЕМ View и устанавливаем DataContext
+            var requestView = new Views.RequestView();
+            requestView.DataContext = RequestVM;  // <- ВАЖНО!
+            CurrentView = requestView;
         }
 
         public void RefreshAllData()

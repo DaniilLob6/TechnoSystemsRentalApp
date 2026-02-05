@@ -13,15 +13,42 @@ namespace TechnoSystemsRentalApp.Converters
     {
         public object Convert(object value, Type targetType, object parameter, CultureInfo culture)
         {
-            if (value is string imageName && !string.IsNullOrEmpty(imageName))
+            try
             {
-                string imagePath = Path.Combine(AppDomain.CurrentDomain.BaseDirectory, "Images", imageName);
-                if (File.Exists(imagePath))
+                if (value is string imageName && !string.IsNullOrWhiteSpace(imageName))
                 {
-                    return new Uri(imagePath);
+                    // Ищем в папке bin\Debug\Images
+                    string imagePath = @"E:\TechnoSystemsRentalApp\TechnoSystemsRentalApp\TechnoSystemsRentalApp\Images\" + imageName;
+
+                    if (File.Exists(imagePath))
+                    {
+                        return new Uri(imagePath, UriKind.Absolute);
+                    }
+
+                    // Если не нашли, попробуем другие возможные пути
+                    string[] otherPaths = {
+                        Path.Combine(AppDomain.CurrentDomain.BaseDirectory, "Images", imageName),
+                        Path.Combine(Directory.GetCurrentDirectory(), "Images", imageName),
+                        Path.Combine(AppDomain.CurrentDomain.BaseDirectory, imageName)
+                    };
+
+                    foreach (var path in otherPaths)
+                    {
+                        if (File.Exists(path))
+                        {
+                            return new Uri(path, UriKind.Absolute);
+                        }
+                    }
                 }
+
+                // Заглушка - если ничего не нашли
+                return new Uri(@"E:\TechnoSystemsRentalApp\TechnoSystemsRentalApp\TechnoSystemsRentalApp\bin\Debug\Images\default_tariff.png", UriKind.Absolute);
             }
-            return new Uri("pack://application:,,,/Images/default_tariff.png");
+            catch (Exception)
+            {
+                // Если совсем всё сломалось - пустая картинка
+                return null;
+            }
         }
 
         public object ConvertBack(object value, Type targetType, object parameter, CultureInfo culture)
@@ -115,4 +142,5 @@ namespace TechnoSystemsRentalApp.Converters
             throw new NotImplementedException();
         }
     }
+
 }

@@ -65,11 +65,11 @@ namespace TechnoSystemsRentalApp.Models
             using (SqlConnection connection = new SqlConnection(connectionString))
             {
                 string query = @"
-                    SELECT t.*, s.Name as ServiceName, s.Category
-                    FROM Tarif t
-                    INNER JOIN Service s ON t.ServiceId = s.Id
-                    WHERE t.IsActive = 1
-                    ORDER BY t.Date";
+            SELECT t.*, s.Name as ServiceName, s.Category
+            FROM Tarif t
+            INNER JOIN Service s ON t.ServiceId = s.Id
+            WHERE t.IsActive = 1
+            ORDER BY t.Date";
 
                 SqlCommand command = new SqlCommand(query, connection);
                 connection.Open();
@@ -112,13 +112,13 @@ namespace TechnoSystemsRentalApp.Models
             using (SqlConnection connection = new SqlConnection(connectionString))
             {
                 string query = @"
-                    SELECT r.*, t.Name as TarifName, u.FullName as UserFullName, 
-                           rs.Name as RequestStatusName
-                    FROM Request r
-                    INNER JOIN Tarif t ON r.TarifId = t.Id
-                    INNER JOIN [User] u ON r.UserId = u.Id
-                    INNER JOIN RequestStatus rs ON r.RequestStatusId = rs.Id
-                    ORDER BY r.CreatedDate DESC";
+            SELECT r.*, t.Name as TarifName, u.FullName as UserFullName, 
+                   rs.Name as RequestStatusName
+            FROM Request r
+            INNER JOIN Tarif t ON r.TarifId = t.Id
+            INNER JOIN [User] u ON r.UserId = u.Id
+            INNER JOIN RequestStatus rs ON r.RequestStatusId = rs.Id
+            ORDER BY r.CreatedDate DESC";
 
                 SqlCommand command = new SqlCommand(query, connection);
                 connection.Open();
@@ -151,7 +151,6 @@ namespace TechnoSystemsRentalApp.Models
 
             return requests;
         }
-
         // Поиск заявок
         public List<Request> SearchRequests(string searchTerm)
         {
