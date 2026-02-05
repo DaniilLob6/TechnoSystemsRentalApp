@@ -1,0 +1,24 @@
+﻿using System;
+
+namespace TechnoSystemsRentalApp.Models
+{
+    public class User
+    {
+        public int Id { get; set; }
+        public string FullName { get; set; }
+        public int RoleId { get; set; }
+        public string RoleName { get; set; }
+        public string Login { get; set; }
+        public string Password { get; set; }
+        public string Email { get; set; }
+        public string Phone { get; set; }
+        public DateTime RegistrationDate { get; set; }
+    }
+
+    public class Role
+    {
+        public const int ADMIN = 1;
+        public const int MANAGER = 2;
+        public const int AUTHORIZED_CLIENT = 3;
+    }
+}
